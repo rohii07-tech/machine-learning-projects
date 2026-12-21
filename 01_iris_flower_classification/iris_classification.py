@@ -120,6 +120,7 @@ sns.heatmap(
 plt.xlabel("Predicted Flower")
 plt.ylabel("Actual Flower")
 plt.title("Iris Flower Classification - Confusion Matrix")
+plt.savefig("confusion_matrix.png", dpi=300, bbox_inches="tight")
 
 plt.show()
 
@@ -134,3 +135,7 @@ predicted_flower = iris.target_names[prediction[0]]
 print("\nNew Flower Prediction:")
 print("Flower Measurements:", new_flower)
 print("Predicted Flower Species:", predicted_flower)
+
+## Confusion Matrix
+
+![Iris Classification Confusion Matrix](confusion_matrix.png)
