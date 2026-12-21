@@ -74,3 +74,7 @@ python .\01_iris_flower_classification\iris_classification.py
 - Making predictions.
 - Evaluating model performance.
 - Visualizing a confusion matrix.
+
+## Confusion Matrix
+
+![Iris Classification Confusion Matrix](confusion_matrix.png)   

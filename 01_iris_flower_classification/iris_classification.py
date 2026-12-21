@@ -135,7 +135,3 @@ predicted_flower = iris.target_names[prediction[0]]
 print("\nNew Flower Prediction:")
 print("Flower Measurements:", new_flower)
 print("Predicted Flower Species:", predicted_flower)
-
-## Confusion Matrix
-
-![Iris Classification Confusion Matrix](confusion_matrix.png)
